@@ -1,0 +1,57 @@
+identifier,runaway_id,source_id,spectral_type,v_r,v_r_error,v_z,v_z_error,log_l,mass_primary,mass_primary_err_plus,mass_primary_err_min,mass_primary_ini,mass_primary_ini_err_plus,mass_primary_ini_err_min,mass_secondary,mass_secondary_err_plus,mass_secondary_err_min,mass_secondary_ini,mass_secondary_ini_err_plus,mass_secondary_ini_err_min,t_evo,t_evo_err_plus,t_evo_err_min,vsini,vsini_err_plus,vsini_err_min,vsini_upper_limit,P_orb,P_orb_error,spt_short,references,remarks
+-,-,-,-,km/s,km/s,km/s,km/s,-,Msun,Msun,Msun,Msun,Msun,Msun,Msun,Msun,Msun,Msun,Msun,Msun,Myr,Myr,Myr,km/s,km/s,km/s,-,days,days,-,-,-
+Cl* NGC 2070 MEL 34 AB,1,4657685534828257792,WN5h + WN5h,287.0,5.0,19.3,5.0,6.43,139,21,18,144,22,17,127.0,17.0,17.0,131.0,18.0,16.0,0.6,0.4,0.4,nan,nan,nan,F,154.6,nan,wnh,Tehrani2019,-
+VFTS 590,2,4657685530496770944,B0.7 Iab,254.1,6.2,-13.6,6.2,5.87,46.8,6.5,6.1,50.6,8.2,6.7,nan,nan,nan,nan,nan,nan,3.4,0.3,0.4,60.0,30.0,30.0,F,nan,nan,borlater,Evans2015a;Schneider2018,-
+Cl* NGC 2070 SMB 182,3,4657685534828070144,O7,295.0,18.0,27.3,18.0,4.94,21.0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,2.9,nan,nan,140.0,nan,nan,F,nan,nan,o7,Castro2018;2021,-
+VFTS 484,4,4657685534828237056,O6-7 V((n)),284.7,1.4,17.0,1.4,5.41,31.0,4.1,2.7,32.2,4.2,3.3,nan,nan,nan,nan,nan,nan,3.7,0.3,0.3,120.0,30.0,30.0,F,nan,nan,o6,Sana2013;Walborn2014;SabinSanjulian2017,-
+VFTS 512 AB,5,4657679655028521472,O2 V-III((f*)),nan,nan,nan,nan,6.04,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,F,nan,nan,o2,Walborn2014;Bestenlehner2014,-
+VFTS 476,6,4657685534828224896,O6 V((f)),246.2,11.0,nan,nan,4.90,25.0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,F,nan,nan,o6,vanGelder2020,Young stellar object?
+VFTS 419,7,4657686290721647872,O9: V(n),273.0,5.6,5.3,5.6,5.07,25.0,2.7,3.4,24.6,3.7,2.9,nan,nan,nan,nan,nan,nan,4.6,0.6,0.5,145.0,30.0,30.0,F,nan,nan,o9,Sana2013;Walborn2014;SabinSanjulian2017,-
+Cl* NGC 2070 SMB 322,8,4657686286410992768,O8,318.0,55.0,50.3,55.0,4.51,17.0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,4.9,nan,nan,210.0,nan,nan,F,nan,nan,o8,Castro2018;2021,-
+VFTS 550,9,4657685569187909120,O5 V((fc))z,266.1,4.3,-1.6,4.3,5.20,29.6,3.5,2.7,30.2,3.6,2.9,nan,nan,nan,nan,nan,nan,3.2,0.4,0.4,50.0,30.0,30.0,F,nan,nan,o5,Sana2013;Walborn2014;SabinSanjulian2014;Schneider2018,-
+Cl* NGC 2070 SMB 146,10,4657685569187801984,O9,278.0,29.0,10.3,29.0,4.84,20.0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,5.8,nan,nan,190.0,nan,nan,F,nan,nan,o9,Castro2018;2021,-
+VFTS 529 AB,11,4657685564905471488,O9.5 (n),295.6,10.8,27.9,10.8,4.71,17.8,0.4,0.4,nan,nan,nan,nan,nan,nan,nan,nan,nan,6.4,1.2,1.3,284.0,42.0,52.0,F,3.8,nan,o9,Graczyk2011;RamirezAgudelo2017;Schneider2018,-
+VFTS 531 AB,12,4657685667984551552,O9.5 III:nn,nan,nan,nan,nan,nan,16.5,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,486.0,24.0,24.0,F,2.0,nan,o9,Martins2005;Graczyk2011;Garland2017,Mass estimated from spectral type and Martins+2005.
+VFTS 517,13,4657685564905335680,O9.5 V-III((n)),274.4,11.2,6.7,11.2,5.09,21.0,1.5,1.1,21.2,1.4,1.3,nan,nan,nan,nan,nan,nan,5.2,0.3,0.3,120.0,30.0,30.0,F,nan,nan,o9,Sana2013;Walborn2014;SabinSanjulian2017,-
+VFTS 830 AB,14,4657682854768769024,O5-6 V(n)((f)),nan,nan,nan,nan,5.11,34.2,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,F,nan,nan,o5,Martins2005;Almeida2017,Mass estimated from spectral type and Martins+2005.
+RMC 144 AB,15,4657686222022977920,WN5/6h + WN6/7h,210.0,20.0,-57.7,20.0,6.44,111.0,12.0,12.0,148.0,14.0,14.0,100.0,12.0,12.0,132.0,20.0,20.0,2.0,0.3,0.3,100.0,nan,nan,T,74.0,nan,wnh,Shenar2021,-
+VFTS 758,16,4657685977170493568,WN5h,nan,nan,nan,nan,6.36,85.6,15.2,16.6,135.8,18.4,34.5,nan,nan,nan,nan,nan,nan,2.2,0.4,0.2,200.0,nan,nan,T,nan,nan,wnh,Bestenlehner2014;Schneider2018,-
+VFTS 479 AB,17,4657686462520312064,O4-5 V((fc))z,269.9,0.7,2.2,0.7,5.14,32.0,6.0,5.0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,F,14.7,nan,o4,Almeida2017,-
+VFTS 682,18,4657685637907503744,WN5h,300.0,10.0,32.3,10.0,6.51,137.8,27.5,15.9,150.0,28.7,17.4,nan,nan,nan,nan,nan,nan,1.0,0.2,0.2,200.0,nan,nan,T,nan,nan,wnh,Bestenlehner2011;Schneider2018,-
+-,19,4657636743986481664,-,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,F,nan,nan,unk,-,-
+VFTS 760,20,4657685981504903552,A9-F0 II,nan,nan,nan,nan,4.11,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,F,nan,nan,borlater,Schneider2018,-
+2MASS J05404275-6909037,21,4657681549098830080,-,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,F,nan,nan,unk,-,-
+VFTS 779 AB,22,4657685912785446528,B1II-III + ?,260.2,0.2,-7.5,0.2,4.73,12.0,3.0,2.0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,F,59.9,nan,borlater,Almeida2017;Shenar2022,-
+VFTS 72,23,4657698454092124416,O2 V-III(n)((f*)),273.6,2.2,5.9,2.2,6.07,97.6,22.2,23.1,101.0,19.3,22.0,nan,nan,nan,nan,nan,nan,0.4,0.8,0.4,185.0,30.0,30.0,F,nan,nan,o2,Sana2013;Walborn2014;Schneider2018,-
+VFTS 37 AB,24,4657689657978343040,B2 III:,288.0,0.6,20.3,0.6,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,267.0,nan,nan,F,41.2,0.2,borlater,Peacut2013;Dufton2013;Villasenor2021,-
+VFTS 16,25,4657690620070706432,O2 III-If*,189.4,1.3,-78.3,1.3,6.12,91.6,11.5,10.5,93.6,13.1,10.6,nan,nan,nan,nan,nan,nan,0.7,0.1,0.1,112.0,30.0,30.0,F,nan,nan,o2,Sana2013;Walborn2014;Schneider2018,-
+2MASS J05400849-6904035,26,4657684224817613312,-,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,F,nan,nan,unk,-,-
+-,27,4657635335237404288,-,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,F,nan,nan,unk,-,-
+VFTS 252,28,4657686703059060224,O8.5 Vz,245.9,2.8,-21.8,2.8,4.73,21.8,0.9,0.9,21.8,0.9,1.0,nan,nan,nan,nan,nan,nan,1.0,0.9,0.8,100.0,30.0,30.0,F,nan,nan,o8,Sana2013;Walborn2014;SabinSanjulian2017;Schneider2018,-
+2MASS J05410904-6857342,29,4657731336333869184,-,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,F,nan,nan,unk,-,-
+-,30,4657670347821452416,-,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,F,nan,nan,unk,-,-
+SK -68 137,31,4657783322622150784,O2-3 III(f*),273.0,nan,5.3,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,F,nan,nan,o2,Walborn1995;Evans2015b;Crowther2016,-
+2MASS J05364212-6904026,32,4657692956532850176,-,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,F,nan,nan,unk,-,-
+-,33,4657700206438680832,-,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,F,nan,nan,unk,Peacut2013,-
+VFTS 617,34,4657687733851287040,WN5ha,nan,nan,nan,nan,6.29,88.4,16.9,15.8,104.4,17.7,19.8,nan,nan,nan,nan,nan,nan,2.0,0.3,0.3,200.0,nan,nan,T,nan,nan,wnh,Schneider2018,-
+OGLE LMC-ECL-20304,35,4657696220708164096,-,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,F,14.5,nan,unk,Peacut2013;Graczyk2011,-
+2MASS J05374102-6905442,36,4657691960100539136,-,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,F,nan,nan,unk,Peacut2013,-
+VFTS 213 AB,37,4657678559800125952,B2 III:e,275.1,0.7,7.4,0.7,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,181.0,nan,nan,F,13.6,nan,borlater,Peacut2013;VillaSenor2021,-
+VFTS 295,38,4657688799003073408,B0-0.5 V,307.7,12.0,40.0,12.0,4.09,11.2,0.6,0.7,11.2,0.6,0.7,nan,nan,nan,nan,nan,nan,11.1,1.8,1.8,298.0,30.0,30.0,F,nan,nan,borlater,Evans2015a;Schneider2018,-
+2MASS J05385591-6851492,39,4657782841585862528,-,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,F,nan,nan,unk,-,-
+VFTS 797,40,4657676360777000320,O3.5 V((n))((fc)),297.5,1.4,29.8,1.4,5.60,48.6,7.2,5.4,50.6,7.4,6.3,nan,nan,nan,nan,nan,nan,1.8,0.3,0.3,140.0,30.0,30.0,F,nan,nan,o3,Sana2013;Walborn2014;Schneider2018,-
+MCPS 084.44781-69.30846,41,4657653786424620800,O2-3 V-III((f*)),277.9,2.9,10.2,2.9,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,F,nan,nan,o2,Evans2015b;Schneider2018,-
+VFTS 772,42,4657688146168391936,B3-5 V-III,253.7,6.1,-14.0,6.1,3.41,5.1,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,61.0,3.0,3.0,F,nan,nan,borlater,Peacut2013;Dufton2013;Evans2015a;Dufton2018,Mass estimated from spectral type and Peacut+2013 assuming a zero-age main-sequence dwarf star
+2MASS J05392689-6914056,43,4657675634882644864,-,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,F,nan,nan,unk,-,-
+VFTS 65,44,4657691891381055232,O8 V(n),268.5,6.6,0.8,6.6,4.80,22.4,1.8,1.6,22.4,1.9,1.6,nan,nan,nan,nan,nan,nan,2.4,0.9,1.4,165.0,30.0,30.0,F,nan,nan,o8,Sana2013;Walborn2014;SabinSanjulian2017;Schneider2018,-
+BI 264,45,4657778649697948032,O5/6 III(f),275.4,5.3,7.7,5.3,nan,37.4,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,F,nan,nan,o5,Martins2005;Evans2015b,Mass estimated from spectral type and Martins+2005.
+-,46,4657283216685753216,-,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,F,nan,nan,unk,-,-
+VFTS 148 AB,47,4657698557171351424,O9.7 II-III(n),nan,nan,nan,nan,nan,20.6,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,F,nan,nan,o9,Martins2005;Walborn2014;Almeida2017,Mass estimated from spectral type and Martins+2005.
+-,48,4657633750417399808,-,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,F,nan,nan,unk,-,-
+KWV2015 J054212.76-685803.6,49,4657732195327468800,A1 Ib / B8 III:,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,F,nan,nan,borlater,Kamath2015,-
+VFTS 33 AB,50,4657690551351250560,B1-1.5 V,270.2,22.8,2.5,22.8,4.26,11.8,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,77.0,nan,nan,F,3.9,nan,borlater,Peacut2013;Evans2015a;Villasenor2021,Mass estimated from spectral type and Peacut+2013.
+VFTS 843,51,4657684534063166848,O9.5 IIIn,269.7,29.2,2.0,29.2,4.44,15.4,0.8,0.8,15.4,0.8,0.8,nan,nan,nan,nan,nan,nan,5.5,1.0,1.3,318.0,32.0,32.0,F,nan,nan,o9,Schneider2018,-
+2MASS J05383911-6934004,52,4657643615940780544,-,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,F,nan,nan,unk,-,-
+2MASS J05403024-6909512,53,4657681613534527616,-,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,F,nan,nan,unk,-,-
+2MASS J05401782-6911526,54,4657681132440914048,-,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,F,nan,nan,unk,-,-
+-,55,4657680861904135296,-,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,F,nan,nan,unk,-,-

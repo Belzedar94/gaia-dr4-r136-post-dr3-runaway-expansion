@@ -1,0 +1,92 @@
+{
+  "argv": [
+    ".venv/Scripts/python.exe",
+    "-B",
+    "-W",
+    "error::RuntimeWarning",
+    "verify_offline.py"
+  ],
+  "cache_dirs": {
+    "MPLCONFIGDIR": "mpl/{tag}",
+    "XDG_CACHE_HOME": "xdg/{tag}"
+  },
+  "environment": {
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "PYTHONHASHSEED": "0"
+  },
+  "outputs_identical": true,
+  "packages": {
+    "astropy": "8.0.3",
+    "matplotlib": "3.10.8",
+    "numpy": "2.3.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.0"
+  },
+  "python": "3.12.0",
+  "runs": [
+    {
+      "elapsed": 10.095,
+      "inputs_sha256": "7ccf6d71f95e4d199873a8fc092e0e4fceda2bd7326837da68753d0310b4b709",
+      "output_sha256": {
+        "replay/all.csv": "e1221a184a08e7a18bd9d1764d66001d473a64e1df1579c59936f6b8a8fd2c54",
+        "replay/cohorts.csv": "db7ad51417c2b3947fc9be4d3b2a002ba7983514b40fbce755d7b4bd8a90e3d6",
+        "replay/conditional_errors.csv": "664aac7f6176c7340440f31d964b5ae2e080efca83de4bb0d764f5929f27f1e3",
+        "replay/contrast.json": "58bfa28b84108c32c3f2fe7385a48de325c3b6e591593ac94fea30c5aa233181",
+        "replay/early.csv": "3d2d9c68e87bd843e72eaf463ed378acc2dc0340be3ed721eb3beb30dc482202",
+        "replay/expansion.png": "b3da11c2a1510f7d3ce89d8ae9f4d64020cebcd1ce6bbc8cd69ce31970ff9f60",
+        "replay/external.png": "c2291debb8d529377e7da95c39c239213b9a8c94bd09616ba2752c009b70e2e5",
+        "replay/field.csv": "db66c4e707a57c12a420d49cf8d4040f5158f6820716083b23541d18fbff6c8a",
+        "replay/helium.csv": "17c745b46aa414375e2fd88aef4da1c3e49d869df512d23b737f46ac5e8a4a96",
+        "replay/hst_relative.csv": "4f5c9b0d443f103802f35c7f7d02cc3295cc90f536bc605fb2698077707ca8ac",
+        "replay/initial_screen.csv": "4fe8dfd99765d987a90a000a15798cc3564e4e27f18dcdc1fa1b28dd5e62d82e",
+        "replay/late.csv": "acfad0d7fddc148008e43d835193cae6e25db8a0a5b16700e0855befdfcaaba9",
+        "replay/motions.csv": "2c735a9d3a3a796e0c260e69be59c1efb625bbdd318ead5d643ca97806257232",
+        "replay/projections.csv": "f8f453d4c8736f3330ce7543ebacd1da8894728c0704b6886945ec649cdb93b5",
+        "replay/reference.csv": "6a95038b64b6a63d2f7092a44f37c80d085dc961b4f4e762c46b130b05c6e9ed",
+        "replay/spectral_control.csv": "52cd4b97d5d67fd3f6c686ca1000da0f04367c1178d313014f6ff16febebef02",
+        "replay/supplementary_windows.csv": "d4c12d479ceba6183b248af66fd5a8cda2dcd7249dea442a3827f18bf1bbd5a0",
+        "replay/vfts328.csv": "d607d247de7eccddbff3bd24fefc42fc27d03fd5571f8abfca6967092db8599c",
+        "replay/vfts328_scatter.csv": "561eba0317981da6d915461423ac38e72d3ab78b4e6865f82f4ee06821bc7ce9"
+      },
+      "rc": 0,
+      "stderr_bytes": 0,
+      "stdout": "Inputs 65. Stars 53. Visits 2055. Earlier 0.781537. Recent 0.485147. Matched null 2667/9999. Injection 0.99819.",
+      "tag": "a",
+      "utc": "2026-12-18T08:26:08Z",
+      "verifier_sha256": "4207a10fa9754bfee6b69b6b39d87740bb31bf4b8f852565cd6c812530848350"
+    },
+    {
+      "elapsed": 9.961,
+      "inputs_sha256": "7ccf6d71f95e4d199873a8fc092e0e4fceda2bd7326837da68753d0310b4b709",
+      "output_sha256": {
+        "replay/all.csv": "e1221a184a08e7a18bd9d1764d66001d473a64e1df1579c59936f6b8a8fd2c54",
+        "replay/cohorts.csv": "db7ad51417c2b3947fc9be4d3b2a002ba7983514b40fbce755d7b4bd8a90e3d6",
+        "replay/conditional_errors.csv": "664aac7f6176c7340440f31d964b5ae2e080efca83de4bb0d764f5929f27f1e3",
+        "replay/contrast.json": "58bfa28b84108c32c3f2fe7385a48de325c3b6e591593ac94fea30c5aa233181",
+        "replay/early.csv": "3d2d9c68e87bd843e72eaf463ed378acc2dc0340be3ed721eb3beb30dc482202",
+        "replay/expansion.png": "b3da11c2a1510f7d3ce89d8ae9f4d64020cebcd1ce6bbc8cd69ce31970ff9f60",
+        "replay/external.png": "c2291debb8d529377e7da95c39c239213b9a8c94bd09616ba2752c009b70e2e5",
+        "replay/field.csv": "db66c4e707a57c12a420d49cf8d4040f5158f6820716083b23541d18fbff6c8a",
+        "replay/helium.csv": "17c745b46aa414375e2fd88aef4da1c3e49d869df512d23b737f46ac5e8a4a96",
+        "replay/hst_relative.csv": "4f5c9b0d443f103802f35c7f7d02cc3295cc90f536bc605fb2698077707ca8ac",
+        "replay/initial_screen.csv": "4fe8dfd99765d987a90a000a15798cc3564e4e27f18dcdc1fa1b28dd5e62d82e",
+        "replay/late.csv": "acfad0d7fddc148008e43d835193cae6e25db8a0a5b16700e0855befdfcaaba9",
+        "replay/motions.csv": "2c735a9d3a3a796e0c260e69be59c1efb625bbdd318ead5d643ca97806257232",
+        "replay/projections.csv": "f8f453d4c8736f3330ce7543ebacd1da8894728c0704b6886945ec649cdb93b5",
+        "replay/reference.csv": "6a95038b64b6a63d2f7092a44f37c80d085dc961b4f4e762c46b130b05c6e9ed",
+        "replay/spectral_control.csv": "52cd4b97d5d67fd3f6c686ca1000da0f04367c1178d313014f6ff16febebef02",
+        "replay/supplementary_windows.csv": "d4c12d479ceba6183b248af66fd5a8cda2dcd7249dea442a3827f18bf1bbd5a0",
+        "replay/vfts328.csv": "d607d247de7eccddbff3bd24fefc42fc27d03fd5571f8abfca6967092db8599c",
+        "replay/vfts328_scatter.csv": "561eba0317981da6d915461423ac38e72d3ab78b4e6865f82f4ee06821bc7ce9"
+      },
+      "rc": 0,
+      "stderr_bytes": 0,
+      "stdout": "Inputs 65. Stars 53. Visits 2055. Earlier 0.781537. Recent 0.485147. Matched null 2667/9999. Injection 0.99819.",
+      "tag": "b",
+      "utc": "2026-12-18T08:26:18Z",
+      "verifier_sha256": "4207a10fa9754bfee6b69b6b39d87740bb31bf4b8f852565cd6c812530848350"
+    }
+  ]
+}

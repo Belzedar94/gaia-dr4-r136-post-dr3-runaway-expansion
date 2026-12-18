@@ -1,0 +1,84 @@
+{
+  "aliases": [
+    "VFTS 328",
+    "VFTS328",
+    "4657678044404109824",
+    "TIC 277299549",
+    "J05382236-6913151",
+    "VFTS 830",
+    "R136 runaways",
+    "R136 runaway",
+    "R136 ejection",
+    "Two waves of massive stars",
+    "VFTS 682",
+    "VFTS 16",
+    "VFTS 72",
+    "RMC 144"
+  ],
+  "utc": "2026-12-18T06:32:44Z",
+  "skydex": {},
+  "index": {
+    "sha": "c8652af6f026902788f7de1fab8cdc6ec871552f",
+    "accessed": "2026-12-18T06:32:44Z",
+    "absent": [],
+    "md": 1457,
+    "prs": 169
+  },
+  "first_light": {
+    "2026-12-02": [],
+    "2026-12-03": [],
+    "2026-12-04": [],
+    "2026-12-05": [],
+    "2026-12-06": [],
+    "2026-12-07": [],
+    "2026-12-08": [],
+    "2026-12-09": [],
+    "2026-12-10": [],
+    "2026-12-11": [],
+    "2026-12-12": [],
+    "2026-12-13": [],
+    "2026-12-14": [],
+    "2026-12-15": [],
+    "2026-12-16": [],
+    "2026-12-17": [],
+    "2026-12-18": []
+  },
+  "zenodo": {
+    "total": 1,
+    "hits": [
+      [
+        10058762,
+        "Reproduction package for the paper \"Two waves of massive stars running away from the young cluster R136\""
+      ]
+    ]
+  },
+  "arxiv": {
+    "total": "6",
+    "hits": [
+      [
+        "http://arxiv.org/abs/1111.0291v1",
+        "Runaway massive stars from R136: VFTS 682 is very likely a \"slow runaway\""
+      ],
+      [
+        "http://arxiv.org/abs/1112.0016v2",
+        "The Very Massive and Hot LMC Star VFTS 682: Progenitor of a Future Dark Gamma-Ray Burst?"
+      ],
+      [
+        "http://arxiv.org/abs/1805.08277v2",
+        "Gaia DR2 reveals a very massive runaway star ejected from R136"
+      ],
+      [
+        "http://arxiv.org/abs/1105.1775v1",
+        "The VLT-FLAMES Tarantula Survey III: A very massive star in apparent isolation from the massive cluster R136"
+      ],
+      [
+        "http://arxiv.org/abs/2410.06255v1",
+        "Two waves of massive stars running away from the young cluster R136"
+      ],
+      [
+        "http://arxiv.org/abs/1103.5386v3",
+        "The VLT-FLAMES Tarantula Survey I: Introduction and observational overview"
+      ]
+    ]
+  }
+}
